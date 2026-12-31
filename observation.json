@@ -1,0 +1,42 @@
+{
+  "resourceType": "Observation",
+  "status": "final",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "718-7",
+        "display": "Hemoglobin [Mass/Volume] in Blood"
+      }
+    ]
+  },
+  "subject": { "reference": "Patient/PT-0001" },
+  "effectiveDateTime": "2026-12-10t09:30:00+01:00",
+  "valueQuantity": {
+    "value": 9.8,
+    "unit": "g/dl",
+    "system": "http://unitsofmeasure.org",
+    "code": "g/dl"
+  },
+  "interpretation": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+          "code": "L",
+          "display": "Low"
+        }
+      ]
+    }
+  ]
+}

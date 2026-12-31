@@ -1,0 +1,65 @@
+{
+  "resourceType": "Patient",
+  /* General purpose complex Types */
+
+  "identifier": [
+    {
+      "system": "http://hospital.org/mrn",
+      "value": "NB-20250806-002"
+    }
+  ],
+  "name": [
+    {
+      "given": ["Aarav"],
+      "family": "Ramesh"
+    }
+  ],
+  "address": [
+    {
+      "line": ["12 MG Road"],
+      "city": "Bengaluru",
+      "country": "IN"
+    }
+  ],
+  "telecom": [
+    {
+      "system": "phone",
+      "value": "+91-80-4444-1234",
+      "use": "mobile"
+    }
+  ],
+
+  /* Primitive Data Types */
+  "active": true,
+  "birthDate": "2000-06-06",
+  "multipleBirthInteger": 2,
+
+  /* metadata Types */
+  "text": {
+    "status": "generated",
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Baby Aarav Ramesh, born 06-Aug-2025, twin 2 of 2.</div>"
+  },
+  "extension": [
+    {
+      "url": "http://hl7.org/fhir/StructureDefinition/patient-birthPlace",
+      "valueAddress": {
+        "city": "Bengaluru",
+        "state": "KA",
+        "country": "IN"
+      }
+    }
+  ],
+  /* _______ special purpose complex Types _______ */
+
+  "photo": [
+    {
+      "contentType": "image/jpeg",
+      "url": "https://pics.org/patients/NB-20250806-002.jpg",
+      "title": "ID Wristband Photo"
+    }
+  ],
+  "managingOrganization": {
+    "reference": "Organization/medblocks-general",
+    "display": "Medblocks General Hospital"
+  }
+}
