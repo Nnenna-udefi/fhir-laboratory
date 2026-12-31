@@ -21,7 +21,7 @@
     ]
   },
   "subject": { "reference": "Patient/PT-0001" },
-  "effectiveDateTime": "2026-12-10t09:30:00+01:00",
+  "effectiveDateTime": "2026-12-10T09:30:00+01:00",
   "valueQuantity": {
     "value": 9.8,
     "unit": "g/dl",

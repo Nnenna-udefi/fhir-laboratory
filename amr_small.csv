@@ -1,0 +1,5 @@
+patient,gender,birth_year,isolate,specimen,organism,antibiotic,result
+PT-0004,female,1994,ISO-001,Urine,Escherichia coli,Ciprofloxacin,R
+PT-0004,female,1994,ISO-001,Urine,Escherichia coli,Gentamicin,S
+PT-0005,male,1947,ISO-002,Blood,Klebsiella pneumoniae,Ceftriaxone,R
+PT-0006,male,2001,ISO-003,Wound swab,Staphylococcus aureus,Cloxacillin,S
